@@ -2,6 +2,9 @@
   # Development Tools
   "zed"
 
+  # Agent sandboxes (docker/tap; arm64 + macOS 14 Sonoma or newer)
+  "docker/tap/sbx"
+
   # Communication Tools
   "zoom"
   "telegram"

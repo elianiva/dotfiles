@@ -49,7 +49,19 @@
     "brilliant": {
       "type": "remote",
       "url": "http://127.0.0.1:3333/mcp",
-      "enabled": true
+      "disabled": true
+    },
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": [
+          "/Users/elianiva/.local/bin/browse",
+          "mcp"
+        ],
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      }
     }
   }
 }

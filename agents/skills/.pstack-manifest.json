@@ -58,14 +58,6 @@
       "mode": "symlink",
       "source": "/Users/elianiva/Development/personal/bb-plugins/bb-plugin-pstack/skills/no-comments"
     },
-    "poteto-agent": {
-      "mode": "symlink",
-      "source": "/Users/elianiva/Development/personal/bb-plugins/bb-plugin-pstack/skills/poteto-agent"
-    },
-    "poteto-mode": {
-      "mode": "symlink",
-      "source": "/Users/elianiva/Development/personal/bb-plugins/bb-plugin-pstack/skills/poteto-mode"
-    },
     "principle-boundary-discipline": {
       "mode": "symlink",
       "source": "/Users/elianiva/Development/personal/bb-plugins/bb-plugin-pstack/skills/principle-boundary-discipline"

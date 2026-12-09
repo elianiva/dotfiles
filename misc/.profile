@@ -28,7 +28,6 @@ export PATH="$HOME/.bun/bin:$PATH"
 export PATH="$HOME/.config/composer/vendor/bin:$PATH"
 export PATH="$HOME/.local/go/bin:$PATH"
 export PATH="$HOME/.pub-cache/bin:$PATH"
-export PATH="$HOME/.cargo/bin:$PATH"
 export PATH="$HOME/.radicle/bin:$PATH"
 
 # vite-plus
@@ -69,3 +68,4 @@ export EXA_API_KEY="436e9f30-422f-4cde-a645-e5a2c1f4c707"
 
 # Vite+ bin (https://viteplus.dev)
 . "$HOME/.vite-plus/env"
+. "$HOME/.cargo/env"

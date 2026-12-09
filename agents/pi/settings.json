@@ -1,9 +1,9 @@
 {
-  "lastChangelogVersion": "1.2.0",
+  "lastChangelogVersion": "1.5.2",
   "defaultProvider": "opencode-go",
-  "defaultModel": "muse-spark-1.3-contributor",
+  "defaultModel": "deepseek-v4.1-flash",
   "defaultThinkingLevel": "high",
-  "theme": "rose-pine-dawn",
+  "theme": "system",
   "quietStartup": true,
   "packages": [
     "npm:@ff-labs/pi-fff",
@@ -19,5 +19,8 @@
   "fullscreenScrollbar": "always",
   "tuiMode": "regular",
   "outputPad": 1,
-  "showCacheMissNotices": true
+  "showCacheMissNotices": true,
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@howaboua/pi-auto-trees\",\"scope\":\"user\"}": "0.1.16"
+  }
 }

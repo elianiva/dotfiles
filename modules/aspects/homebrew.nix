@@ -24,6 +24,7 @@ in
           "homebrew/homebrew-bundle" = inputs.homebrew-bundle;
           "BarutSRB/homebrew-tap" = inputs.homebrew-barutsrb;
           "onevcat/homebrew-tap" = inputs.homebrew-onevcat;
+          "docker/homebrew-tap" = inputs.homebrew-docker;
         };
         mutableTaps = false;
         autoMigrate = true;

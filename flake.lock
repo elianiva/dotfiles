@@ -23,16 +23,16 @@
     "brew-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1789661079,
-        "narHash": "sha256-geVTQ51PGZ1mLULM5k7wO7qt/6xenOR/YG8X7Q3eCaI=",
+        "lastModified": 1795051546,
+        "narHash": "sha256-8qp8StbMuOtXNqnfLa2ABjB+pIdHJBax5LJCs2eMhKQ=",
         "owner": "Homebrew",
         "repo": "brew",
-        "rev": "edb70f031e4170c780799633a1226ff73e1077f4",
+        "rev": "3e47189a707c739ee1278a28a3b845f5834574e6",
         "type": "github"
       },
       "original": {
         "owner": "Homebrew",
-        "ref": "7.0.4",
+        "ref": "7.0.15",
         "repo": "brew",
         "type": "github"
       }
@@ -44,10 +44,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1786845137,
+        "lastModified": 1796591634,
         "owner": "nix-darwin",
         "repo": "nix-darwin",
-        "rev": "4cff07de74b50e64bdd68cd4e722ab5b6b35ee48",
+        "rev": "47d60cdb05938286ffaa99a5a8bdb88fff23b983",
         "type": "github"
       },
       "original": {
@@ -59,10 +59,10 @@
     },
     "den": {
       "locked": {
-        "lastModified": 1790620498,
+        "lastModified": 1796665984,
         "owner": "denful",
         "repo": "den",
-        "rev": "7594405b45e0ce2d5a418fe104a26e17f6b1dd8f",
+        "rev": "99d9c70be584bb6cbd9a7dddaab04a1ee18f4525",
         "type": "github"
       },
       "original": {
@@ -111,10 +111,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1790989254,
+        "lastModified": 1796710576,
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "acd21c5a3420a9d5fd0ed06299b10828267ef9ba",
+        "rev": "8eb1f6c4d3ab977a0d154dd4f057cdebefaacc1e",
         "type": "github"
       },
       "original": {
@@ -156,10 +156,10 @@
     "homebrew-cask": {
       "flake": false,
       "locked": {
-        "lastModified": 1791023604,
+        "lastModified": 1796712164,
         "owner": "homebrew",
         "repo": "homebrew-cask",
-        "rev": "7fa23cfb185216c405f414c9cf505ffd5e4cc876",
+        "rev": "b0b8e89637d9565ff394771c0bab2f70bf864f92",
         "type": "github"
       },
       "original": {
@@ -171,10 +171,10 @@
     "homebrew-core": {
       "flake": false,
       "locked": {
-        "lastModified": 1791024465,
+        "lastModified": 1796714328,
         "owner": "homebrew",
         "repo": "homebrew-core",
-        "rev": "5d5c3a086d0641cca7e7bf53ec58db1ad36af5be",
+        "rev": "767a960e48f71185aeaf9eda22b61b2e18fa2b41",
         "type": "github"
       },
       "original": {
@@ -183,13 +183,28 @@
         "type": "github"
       }
     },
+    "homebrew-docker": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796373862,
+        "owner": "docker",
+        "repo": "homebrew-tap",
+        "rev": "cae67f9ee7726f820e0033ed7dc3b55287afcf2e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "docker",
+        "repo": "homebrew-tap",
+        "type": "github"
+      }
+    },
     "homebrew-onevcat": {
       "flake": false,
       "locked": {
-        "lastModified": 1790691309,
+        "lastModified": 1796572719,
         "owner": "onevcat",
         "repo": "homebrew-tap",
-        "rev": "eaeed7984f39e1e27275cc68dca0dd4413925ba0",
+        "rev": "ef2a3acb7816fa162036a4d8ac3059df67445c43",
         "type": "github"
       },
       "original": {
@@ -270,10 +285,10 @@
         "brew-src": "brew-src"
       },
       "locked": {
-        "lastModified": 1789928041,
+        "lastModified": 1795755327,
         "owner": "zhaofengli",
         "repo": "nix-homebrew",
-        "rev": "c11cccfdd36dd69b5323d70d354b2853379c2426",
+        "rev": "b279e781fbfede43b2b20e7278cf3c5312ca3301",
         "type": "github"
       },
       "original": {
@@ -336,10 +351,10 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1790769526,
+        "lastModified": 1796307004,
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "c9fe7d12cd78d1adcd12dd15e24432dde5b155a0",
+        "rev": "9166c1c574e359658c018c4a8a852ded7e553a18",
         "type": "github"
       },
       "original": {
@@ -375,6 +390,7 @@
         "homebrew-bundle": "homebrew-bundle",
         "homebrew-cask": "homebrew-cask",
         "homebrew-core": "homebrew-core",
+        "homebrew-docker": "homebrew-docker",
         "homebrew-onevcat": "homebrew-onevcat",
         "import-tree": "import-tree",
         "ioshelfka": "ioshelfka",

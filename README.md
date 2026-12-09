@@ -240,7 +240,7 @@ just darwin
 What this does:
 
 - `den.hosts.aarch64-darwin.melon` → `darwinConfigurations.melon`, with `nixpkgs.overlays` = `fenix` + `jj-starship` (`aspects/host-darwin.nix`)
-- `den.aspects.homebrew` declaratively taps `homebrew/core`, `cask`, `bundle`, `BarutSRB`, `onevcat` (`mutableTaps = false`)
+- `den.aspects.homebrew` declaratively taps `homebrew/core`, `cask`, `bundle`, `BarutSRB`, `onevcat`, `docker/tap` (`mutableTaps = false`) — each tap is a pinned flake input (`homebrew-*`)
 - `homebrew` brews/casks from `modules/_lib/brews.nix`/`casks.nix` (`onActivation.cleanup = "zap"`)
 - `environment.systemPackages` from the darwin branch of `aspects/packages.nix` + `aspects/go.nix`
 - `fonts.packages` from the darwin branch of `aspects/fonts.nix` (includes Iosevka 34.8 TTC)
@@ -264,6 +264,8 @@ sudo determinate-nixd upgrade
 
 - **Hostname**: the host name (and `networking.hostName`, via `den.batteries.hostname`) comes from `den.hosts.aarch64-darwin.melon` in `modules/hosts.nix`; change it there or `sudo scutil --set HostName <new>` before switch.
 - **Homebrew**: managed declaratively. Do not `brew install` manually — add to `modules/_lib/brews.nix`/`casks.nix`. `mutableTaps = false` means manual `brew tap` will be reverted.
+- **Third-party taps**: a tap needs a pinned flake input (`homebrew-<name>.url` + `.flake = false` in `flake.nix`) *and* an entry in `nix-homebrew.taps` (`modules/aspects/homebrew.nix`). `homebrew.taps` is derived from that map, so adding one place is enough. Reference its casks fully qualified, e.g. `"docker/tap/sbx"`.
+- **Docker Sandboxes (`sbx`)**: installed from the `docker/tap` cask — Apple Silicon + macOS 14 Sonoma or newer only. It runs agents in a sandboxed VM, e.g. `sbx run --kit "docker.io/sbx/pi-kit:latest" pi` (see the [Pi kit](https://github.com/docker/sbx-kits-contrib/tree/main/pi) docs). This is unrelated to Docker Engine on Linux above.
 - **Rosetta**: `nix-homebrew.enableRosetta = true` allows x86 brews on Apple Silicon.
 - **Touch ID for sudo**: `security.pam.services.sudo_local.touchIdAuth = true` — works after first switch.
 - **Determinate `nix.conf`**: `/etc/nix/nix.conf` is owned by Determinate (`!include nix.custom.conf`). Do not edit directly — use `nix.custom.conf` or `nixConfig` in `flake.nix`.
